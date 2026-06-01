@@ -15,7 +15,6 @@ env/
 
 # Eval outputs
 results.csv
-results.png
 
 # OS
 .DS_Store
